@@ -1,0 +1,14 @@
+spring:
+#  profile:
+#    active: dev
+  application:
+    name: EventManagement
+  config:
+    import: optional:configserver:http://localhost:8888
+
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: refresh
